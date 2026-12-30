@@ -1,5 +1,11 @@
 name: Tests
-on: workflow_dispatch
+
+on: 
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
 jobs:
   test:
     runs-on: ubuntu-latest
