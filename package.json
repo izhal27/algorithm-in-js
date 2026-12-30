@@ -1,5 +1,15 @@
 {
   "name": "algorithm-in",
+  "author": {
+    "name": "Risal Walangadi",
+    "email": "risal.walangadi@gmail.com"
+  },
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "https://www.opensource.org/licenses/mit-license.php"
+    }
+  ],
   "version": "1.0.0",
   "description": "JavaScript Algorithms and Data Structures.",
   "main": "index.js",
@@ -11,8 +21,6 @@
     "type": "git",
     "url": "git+https://github.com/izhal27/algorithm-in-js.git"
   },
-  "author": "Risal Walangadi",
-  "license": "ISC",
   "bugs": {
     "url": "https://github.com/izhal27/algorithm-in-js/issues"
   },
