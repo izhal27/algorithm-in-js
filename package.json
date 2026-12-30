@@ -4,7 +4,8 @@
   "description": "JavaScript Algorithms and Data Structures.",
   "main": "index.js",
   "scripts": {
-    "test": "jest --watch"
+    "test": "jest",
+    "test-watch": "jest --watch"
   },
   "repository": {
     "type": "git",
